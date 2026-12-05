@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-agent-supabase-whatsapp",
+  "version": "1.0.0",
+  "description": "Modular skills for designing, auditing, implementing, testing, and securing a single-business Supabase backend integrated with one Meta WhatsApp Cloud API number.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AI Agent Supabase WhatsApp",
+        "shortDescription": "Supabase WhatsApp Backend",
+        "longDescription": "A documentation-driven skills plugin for a single-business WhatsApp Cloud API backend on Supabase. It coordinates requirements, database design, Edge Functions, Meta API integration, webhooks, Realtime authorization, and security audits. The v1.0 baseline is text-only and does not use Supabase Auth. It does not deploy or modify production without explicit approval.",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Audit my Supabase WhatsApp backend against the v1.0 requirements.",
+          "Review this WhatsApp webhook or Edge Function for security and correctness.",
+          "Prepare an implementation plan without changing production."
+        ]
+      }
+    }
+  }
+}
